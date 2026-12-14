@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonders of Nature | Photo Gallery</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+            box-sizing: border-box;
+        }
+             body{
+        font-family: Arial, sans-serif;
+        background-color: #f1faee;
+        }
+        
+        header{
+            display: flex; 
+            flex-direction: column;
+            align-items: center;
+            color: #d8f3dc;
+            background-color:#2d6a4f ;
+            padding: 25px;
+            gap:8px;
+        }
+header h1 {
+    transition: transform 0.3s ease;
+}
+header h1:hover{
+    transform: scale(1.03);
+}
+        main{
+            margin: 15px;
+            padding: 10px;
+            min-height: 100vh;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        main img{
+            height: 250px;
+            width:300px;
+             object-fit: cover;
+            min-width: 250px;
+            max-width: 400px;
+            flex-basis: 250px;
+            flex-grow:1;
+            border-radius: 12px;
+            box-shadow: 5px 6px 12px rgba(1, 2, 2, 0.501);
+            transition:transform 0.3s ease, box-shadow 0.3s ease;
+            cursor:pointer;
+        }
+        main img:hover{
+            transform:rotate(-2deg) scale(1.05);
+            box-shadow:2px 3px 12px rgba(1,0,4,0.3);
+
+        }
+        main img:nth-child(2n+1):hover{
+            transform:rotate(2deg) scale(1.05);
+        }
+        footer {
+    background-color: #2d6a4f;
+    color: #d8f3dc;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 600px) {
+    main img {
+        flex-basis: 100%;
+        max-width: 100%;
+        height: 220px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Wonders of Nature</h1>
+        <h2>Let's Explore…</h2>
+    </header>
+    <main>
+        <img src="https://images.unsplash.com/photo-1593715857983-5531aa640471?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Purple lavender field in Provence, France" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1768813282031-2aec62eee8b7?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Green aurora borealis glowing over a calm lake at night" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1685130601092-a0788272607f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Rakotzbrücke bridge reflected in a lake" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Close-up of green leaves" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1779753752710-21647a952203?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Waterfall flowing through a forest" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1667359368595-6ef8cc90f37b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Sunset glowing over the horizon" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1634391325323-9ae90e52dc3b?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Thick fog drifting over a forest" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1726236791758-791b49f66724?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Trees with pink blossoms" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1547707188-cdbffa0bc270?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Peacock displaying its feathers" loading="lazy">
+    <img src="https://plus.unsplash.com/premium_photo-1674917000586-b7564f21540e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Mountain peaks under a clear sky" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1776260465095-7dfb81b904f1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Green natural landscape" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1513165400426-a8371fb94fbd?q=80&w=1306&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Rocky mountain terrain" loading="lazy">
+    </main>
+    <footer>
+    <p>© 2026 Wonders of Nature | Explore the Beauty of Nature</p>
+</footer>
+    
+</body>
+</html>
